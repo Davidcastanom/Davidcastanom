@@ -3,9 +3,6 @@
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 
 <br/>
-
-# DAVID CASTAÑO
-
 **BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
 
 Estudiante de Tecnología en Gestión Administrativa | IU Digital de Antioquia
@@ -74,7 +71,7 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 <table>
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/Davidcastanom/Credit_Intelligence_Colombia">
+<a href="https://credit-intelligence-colombia-1.onrender.com/">
 <img src="assets/projects/credit-intelligence.png" width="100%" alt="Credit Intelligence"/>
 <br/><b>CREDIT INTELLIGENCE</b>
 </a>
