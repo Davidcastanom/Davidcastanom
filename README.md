@@ -3,6 +3,7 @@
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 
 <br/>
+
 **BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
 
 Estudiante de Tecnología en Gestión Administrativa | IU Digital de Antioquia
