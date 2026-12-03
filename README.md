@@ -80,7 +80,7 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 </td>
 
 <td align="center" width="33%">
-<a href="https://github.com/Davidcastanom/auditdata-ai">
+<a href="https://auditdata-ai-1.onrender.com/#/comprender">
 <img src="assets/projects/auditdata-ai.png" width="100%" alt="Auditdata AI"/>
 <br/><b>AUDITDATA AI</b>
 </a>
