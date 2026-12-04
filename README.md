@@ -47,7 +47,6 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 </tr>
 </table>
 
----
 
 <div align="center">
 
@@ -61,7 +60,6 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 
 </div>
 
----
 
 <div align="center">
 
