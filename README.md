@@ -4,44 +4,146 @@
 
 <img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
 
-BUSINESS × TECHNOLOGY
+<br/>
 
-<a href="https://data-analyst-technical-portfolio-da.vercel.app/">PORTFOLIO</a> ·
-<a href="https://www.linkedin.com/in/david-esteban-casta%C3%B1o-meneses-62a30a350/">LINKEDIN</a> ·
-<a href="https://orcid.org/0009-0007-2870-4826">ORCID</a> ·
-<a href="mailto:david.castanom@est.iudigital.edu.co">CONTACTO</a>
+BUSINESS SYSTEMS / DATA / TECHNOLOGY
+
+From real-world operations to digital solutions.
 
 <br/>
 
-</div>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,flask,sqlite,git,github,linux&theme=dark" alt="Technologies"/>
+<a href="https://data-analyst-technical-portfolio-da.vercel.app/"><strong>PORTFOLIO ↗</strong></a>
+  ·  
+<a href="https://www.linkedin.com/in/david-esteban-casta%C3%B1o-meneses-62a30a350/">LINKEDIN ↗</a>
+  ·  
+<a href="https://orcid.org/0009-0007-2870-4826">ORCID ↗</a>
+  ·  
+<a href="mailto:david.castanom@est.iudigital.edu.co">CONTACT ↗</a>
 
 </div>
 
 <br/>
 
+<table> <tr> <td width="33%" align="center">
+
+<strong>01 / EXPERIENCE</strong>
+<br/>
+<sub>10+ YEARS</sub>
+<br/>
+Production · Logistics · Inventory
+
+</td> <td width="33%" align="center">
+
+<strong>02 / EDUCATION</strong>
+<br/>
+<sub>IU DIGITAL</sub>
+<br/>
+Business Administration Management
+
+</td> <td width="33%" align="center">
+
+<strong>03 / FOCUS</strong>
+<br/>
+<sub>IN DEVELOPMENT</sub>
+<br/>
+Data · Software · Cloud
+
+</td>
+</tr>
+</table>
+
+<br/>
+
 <div align="center">
+
+TECHNOLOGY STACK
+
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,flask,sqlite,git,github,linux&theme=dark" alt="Technology stack"/>
+
+</div>
+
+<br/>
 
 <img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
 
-SELECTED WORK
+<div align="center">
 
-<table> <tr> <td align="center" width="33%"> <a href="https://credit-intelligence-colombia-1.onrender.com/"> <img src="assets/projects/credit-intelligence.png" width="100%" alt="Credit Intelligence"/> <br/><b>CREDIT INTELLIGENCE</b> </a> <br/><sub>Financial data</sub> </td>
+SELECTED PROJECTS
 
-<td align="center" width="33%"> <a href="https://auditdata-ai-1.onrender.com/#/comprender"> <img src="assets/projects/auditdata-ai.png" width="100%" alt="Auditdata AI"/> <br/><b>AUDITDATA AI</b> </a> <br/><sub>Data quality</sub> </td>
+<sub>BUILDING SOLUTIONS FOR REAL-WORLD PROBLEMS</sub>
 
-<td align="center" width="33%"> <a href="https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/"> <img src="assets/projects/digital-passport.png" width="100%" alt="Digital Passport"/> <br/><b>DIGITAL PASSPORT</b> </a> <br/><sub>Information management</sub> </td> </tr> </table>
+<br/><br/>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://credit-intelligence-colombia-1.onrender.com/">
+<img src="assets/projects/credit-intelligence.png" width="100%" alt="Credit Intelligence"/>
+</a>
+
+<h3 align="center">01 / CREDIT INTELLIGENCE</h3>
+
+<p align="center"> <sub>FINANCIAL DATA · PYTHON · FLASK</sub> </p>
+
+<p align="center"> Herramienta de consulta, comparación y simulación de tasas de interés. </p>
+
+<p align="center"> <a href="https://github.com/Davidcastanom/Credit_Intelligence_Colombia">SOURCE CODE ↗</a> </p>
+
+</td>
+
+<td width="33%" valign="top">
+
+<a href="https://auditdata-ai-1.onrender.com/#/comprender"> <img src="assets/projects/auditdata-ai.png" width="100%" alt="Auditdata AI"/> </a>
+
+<h3 align="center">02 / AUDITDATA AI</h3>
+
+<p align="center">
+<sub>DATA QUALITY · AUTOMATION</sub>
+</p>
+
+<p align="center">
+Herramienta para limpieza, validación y evaluación de calidad de datos.
+</p>
+
+<p align="center">
+<a href="https://github.com/Davidcastanom/auditdata-ai">SOURCE CODE ↗</a>
+</p>
+
+</td>
+
+<td width="33%" valign="top">
+
+<a href="https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/"> <img src="assets/projects/digital-passport.png" width="100%" alt="Digital Passport"/> </a>
+
+<h3 align="center">03 / DIGITAL PASSPORT</h3>
+
+<p align="center">
+<sub>INFORMATION · INTEROPERABILITY</sub>
+</p>
+
+<p align="center">
+Propuesta de gestión centralizada e interoperabilidad de información.
+</p>
+
+<p align="center">
+<a href="https://github.com/Davidcastanom/digital-passport">SOURCE CODE ↗</a>
+</p>
+
+</td> </tr> </table>
 
 <br/>
 
-<a href="https://github.com/Davidcastanom?tab=repositories"> <img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-00A8FF?style=flat-square&logo=github&logoColor=white"/> </a>
+<a href="https://github.com/Davidcastanom?tab=repositories"> <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-00A8FF?style=for-the-badge&logo=github&logoColor=white" alt="View all projects"/> </a>
 
 <br/><br/>
+
+<img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
+
+DAVID CASTAÑO
+
+BUSINESS KNOWLEDGE × TECHNOLOGICAL THINKING
 
 MEDELLÍN · COLOMBIA
 
 </div>
-
