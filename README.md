@@ -70,10 +70,9 @@ From real-world operations to digital solutions.
       <sub>DATA · SOFTWARE · CLOUD</sub>
     </td>
   </tr>
-</div>
-
-
 <br/>
+
+</div>
 
 <div align="center">
 
