@@ -37,7 +37,6 @@ From real-world operations to digital solutions.
 
 <div align="center">
 
-<table>
   <tr>
     <td align="center" valign="middle" width="65">
       <img src="assets/numbers/01.svg" width="42" alt="01"/>
@@ -64,13 +63,12 @@ From real-world operations to digital solutions.
     <td align="center" valign="middle">
       <img src="assets/numbers/03.svg" width="42" alt="03"/>
     </td>
-    <td align="left" valign="middle">
+     <td align="left" valign="middle">
       <strong>FOCUS</strong>
       <br/>
       <sub>DATA · SOFTWARE · CLOUD</sub>
     </td>
   </tr>
-</table>
 
 </div>
 
