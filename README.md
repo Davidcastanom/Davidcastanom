@@ -38,21 +38,21 @@ From real-world operations to digital solutions.
   <br/>
 
   <p>
-    <img src="assets/numbers/01.svg" width="30" alt="01" align="middle"/>
+    <img src="assets/numbers/01.svg" width="34" height="34" alt="01"/>
     &nbsp;<strong>EXPERIENCE</strong>
     &nbsp;·&nbsp;
     <sub>10+ YEARS IN PRODUCTION, LOGISTICS & INVENTORY</sub>
   </p>
 
   <p>
-    <img src="assets/numbers/02.svg" width="30" alt="02" align="middle"/>
+    <img src="assets/numbers/02.svg" width="34" height="34" alt="02"/>
     &nbsp;<strong>EDUCATION</strong>
     &nbsp;·&nbsp;
     <sub>IU DIGITAL DE ANTIOQUIA</sub>
   </p>
 
   <p>
-    <img src="assets/numbers/03.svg" width="30" alt="03" align="middle"/>
+    <img src="assets/numbers/03.svg" width="34" height="34" alt="03"/>
     &nbsp;<strong>FOCUS</strong>
     &nbsp;·&nbsp;
     <sub>DATA · SOFTWARE · CLOUD</sub>
