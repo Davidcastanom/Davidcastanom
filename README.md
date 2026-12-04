@@ -140,12 +140,9 @@ Propuesta de gestión centralizada e interoperabilidad de información.
 </td> 
 </tr> 
 </table>
-
 <br/>
 
 <a href="https://github.com/Davidcastanom?tab=repositories"> <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-00A8FF?style=for-the-badge&logo=github&logoColor=white" alt="View all projects"/> </a>
-
-<br/><br/>
 
 <img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
 
