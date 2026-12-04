@@ -79,7 +79,7 @@ SELECTED PROJECTS
 
 <br/><br/>
 
-<img src="assets/banners/hero-banner.png" width="100%" height="17"/>
+<img src="assets/banners/rayo.png" width="100%" height="20"/>
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -136,7 +136,9 @@ Propuesta de gestión centralizada e interoperabilidad de información.
 <a href="https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/">SOURCE WEB ↗</a>
 </p>
 
-</td> </tr> </table>
+</td> 
+</tr> 
+</table>
 
 <br/>
 
