@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banners/rayo.png" width="100%" height="20"/>
+<img src="assets/banners/rayo.png" width="100%" height="15"/>
 
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 
@@ -152,6 +152,6 @@ BUSINESS KNOWLEDGE × TECHNOLOGICAL THINKING
 
 MEDELLÍN · COLOMBIA
 
-<img src="assets/banners/rayo.png" width="100%" height="18"/>
+<img src="assets/banners/rayo.png" width="100%" height="15"/>
 
 </div>
