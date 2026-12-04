@@ -36,7 +36,10 @@ From real-world operations to digital solutions.
 <br/>
 
 <table> 
-<tr>
+  
+  <td width="70%" align="center"> 
+    
+ <tr>
   <td width="33%" align="center">
     <strong>01 / EXPERIENCE</strong>
      <br/>
@@ -61,7 +64,9 @@ From real-world operations to digital solutions.
       Data · Software · Cloud
       </td>
     </tr>
-    
+
+   </td> 
+      
 </table>
 
 <br/>
