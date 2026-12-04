@@ -33,6 +33,8 @@ From real-world operations to digital solutions.
 
 </div>
 
+<img src="assets/banners/rayo.png" width="100%" height="18"/>
+
 <div align="left">
   <br/> 
   <p>
@@ -152,5 +154,7 @@ David Castaño.
 BUSINESS KNOWLEDGE × TECHNOLOGICAL THINKING
 
 MEDELLÍN · COLOMBIA
+
+<img src="assets/banners/rayo.png" width="100%" height="18"/>
 
 </div>
