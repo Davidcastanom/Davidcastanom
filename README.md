@@ -37,8 +37,8 @@ From real-world operations to digital solutions.
 <div align="center">
   <br/>
 
-  <div align="center">
-    <img src="assets/numbers/01.svg" width="42" alt="01"/>
+  <div>
+    <img src="assets/numbers/01.svg" width="42" alt="01" align="middle"/>
     <strong>EXPERIENCE</strong>
     <br/>
     <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
@@ -46,8 +46,8 @@ From real-world operations to digital solutions.
 
   <br/>
 
-  <div align="center">
-    <img src="assets/numbers/02.svg" width="42" alt="02"/>
+  <div>
+    <img src="assets/numbers/02.svg" width="42" alt="02" align="middle"/>
     <strong>EDUCATION</strong>
     <br/>
     <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
@@ -55,8 +55,8 @@ From real-world operations to digital solutions.
 
   <br/>
 
-  <div align="center">
-    <img src="assets/numbers/03.svg" width="42" alt="03"/>
+  <div>
+    <img src="assets/numbers/03.svg" width="42" alt="03" align="middle"/>
     <strong>FOCUS</strong>
     <br/>
     <sub>DATA · SOFTWARE · CLOUD</sub>
