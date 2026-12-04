@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
-  <text x="40" y="56"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <text x="24" y="34"
         text-anchor="middle"
         font-family="Arial, sans-serif"
-        font-size="42"
-        font-weight="700"
+        font-size="25"
+        font-weight="600"
         fill="#00A8FF">01</text>
 </svg>
