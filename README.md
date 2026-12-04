@@ -81,12 +81,6 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 
 *Explora algunos de mis proyectos.*
 
-<table>
-  <div align="center">
-  <img src="assets/dividers/divider-main.svg"
-       width="100%"
-       alt="Separador decorativo"/>
-</div>
 <tr>
 <td align="center" width="33%">
 <a href="https://credit-intelligence-colombia-1.onrender.com/">
@@ -112,6 +106,14 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 <br/><sub>Gestión de información</sub>
 </td>
 </tr>
+
+<table>
+  <div align="center">
+  <img src="assets/dividers/divider-main.svg"
+       width="100%"
+       alt="Separador decorativo"/>
+</div>
+  
 </table>
 
 <a href="https://github.com/Davidcastanom?tab=repositories">
