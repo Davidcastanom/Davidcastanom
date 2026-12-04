@@ -31,12 +31,10 @@ From real-world operations to digital solutions.
 
 </div>
 
-<div align="center">
-  <br/>
-  <a align="left">
-    <img src="assets/numbers/01.svg" width="34" height="34" alt="01"/>
-  </a>
+<div align="left">
+  <br/> 
   <p>
+    <img src="assets/numbers/01.svg" width="34" height="34" alt="01"/>
     &nbsp;<strong>EXPERIENCE</strong>
     &nbsp;·&nbsp;
     <sub>10+ YEARS IN PRODUCTION, LOGISTICS & INVENTORY</sub>
