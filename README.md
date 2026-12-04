@@ -69,6 +69,8 @@ TECHNOLOGY STACK
 
 <img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
 
+<img src="assets/banners/ojo.svg" width="100%" height="24" alt=""/>
+
 <div align="center">
 
 SELECTED PROJECTS
@@ -88,11 +90,11 @@ SELECTED PROJECTS
 
 <h3 align="center">CREDIT INTELLIGENCE</h3>
 
-<p align="center"> <sub>FINANCIAL DATA · PYTHON · FLASK</sub> </p>
+<p align="left"> <sub>FINANCIAL DATA · PYTHON · FLASK</sub> </p>
 
-<p align="center"> Herramienta de consulta, comparación y simulación de tasas de interés. </p>
+<p align="left"> Herramienta de consulta, comparación y simulación de tasas de interés. </p>
 
-<p align="center"> <a href="https://credit-intelligence-colombia-1.onrender.com/">SOURCE WEB ↗</a> </p>
+<p align="left"> <a href="https://credit-intelligence-colombia-1.onrender.com/">SOURCE WEB ↗</a> </p>
 
 </td>
 
@@ -102,15 +104,15 @@ SELECTED PROJECTS
 
 <h3 align="center">AUDITDATA AI</h3>
 
-<p align="center">
+<p align="left">
 <sub>DATA QUALITY · AUTOMATION</sub>
 </p>
 
-<p align="center">
+<p align="left">
 Herramienta para limpieza, validación y evaluación de calidad de datos.
 </p>
 
-<p align="center">
+<p align="left">
 <a href="https://auditdata-ai-1.onrender.com/">SOURCE WEB ↗</a>
 </p>
 
@@ -122,15 +124,15 @@ Herramienta para limpieza, validación y evaluación de calidad de datos.
 
 <h3 align="center">DIGITAL PASSPORT</h3>
 
-<p align="center">
+<p align="left">
 <sub>INFORMATION · INTEROPERABILITY</sub>
 </p>
 
-<p align="center">
+<p align="left">
 Propuesta de gestión centralizada e interoperabilidad de información.
 </p>
 
-<p align="center">
+<p align="left">
 <a href="https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/">SOURCE WEB ↗</a>
 </p>
 
