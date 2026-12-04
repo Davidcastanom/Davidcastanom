@@ -1,6 +1,7 @@
 <div align="center">
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 <br/>
+  
 # David Castaño.
 
 <div align="center">
