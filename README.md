@@ -81,9 +81,9 @@ SELECTED PROJECTS
 
 <br/><br/>
 
-<img src="assets/banners/hero-banner.png" width="50%"/>
+<img src="assets/banners/hero-banner.png" width="100%"/>
 
-<img src="assets/dividers/divider-header.svg" width="100%" height="5" alt=""/>
+<img src="assets/dividers/divider-header.svg" width="100%" height="5%" alt=""/>
 
 <table>
 <tr>
