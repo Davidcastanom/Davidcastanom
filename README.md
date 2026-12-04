@@ -10,7 +10,7 @@
        alt="Separador"/>
 </div>
 
-#David Castaño.
+# David Castaño.
 
 **BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
 
@@ -74,6 +74,7 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 
 *Explora algunos de mis proyectos.*
 
+<table>
   <div align="center">
   <img src="assets/dividers/divider-main.svg"
        width="100%"
