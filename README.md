@@ -93,7 +93,7 @@ SELECTED PROJECTS
 <img src="assets/projects/credit-intelligence.png" width="100%" alt="Credit Intelligence"/>
 </a>
 
-<h3 align="center">01 / CREDIT INTELLIGENCE</h3>
+<h3 align="center">CREDIT INTELLIGENCE</h3>
 
 <p align="center"> <sub>FINANCIAL DATA · PYTHON · FLASK</sub> </p>
 
@@ -107,7 +107,7 @@ SELECTED PROJECTS
 
 <a href="https://auditdata-ai-1.onrender.com/#/comprender"> <img src="assets/projects/auditdata-ai.png" width="100%" alt="Auditdata AI"/> </a>
 
-<h3 align="center">02 / AUDITDATA AI</h3>
+<h3 align="center">AUDITDATA AI</h3>
 
 <p align="center">
 <sub>DATA QUALITY · AUTOMATION</sub>
@@ -127,7 +127,7 @@ Herramienta para limpieza, validación y evaluación de calidad de datos.
 
 <a href="https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/"> <img src="assets/projects/digital-passport.png" width="100%" alt="Digital Passport"/> </a>
 
-<h3 align="center">03 / DIGITAL PASSPORT</h3>
+<h3 align="center">DIGITAL PASSPORT</h3>
 
 <p align="center">
 <sub>INFORMATION · INTEROPERABILITY</sub>
