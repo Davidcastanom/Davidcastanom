@@ -35,31 +35,44 @@ From real-world operations to digital solutions.
 </div>
 <br/>
 
+<div align="center">
+
 <table>
   <tr>
-    <td width="33.33%" align="center" valign="middle">
-      <strong>01 / EXPERIENCE</strong>
-      <br/>
-      <sub>10+ YEARS</sub>
-      <br/>
-      Production · Logistics · Inventory
+    <td align="center" valign="middle" width="65">
+      <img src="assets/numbers/01.svg" width="42" alt="01"/>
     </td>
-    <td width="33.33%" align="center" valign="middle">
-      <strong>02 / EDUCATION</strong>
+    <td align="left" valign="middle">
+      <strong>EXPERIENCE</strong>
       <br/>
-      <sub>IU DIGITAL</sub>
-      <br/>
-      Business Administration Management
+      <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
     </td>
-    <td width="33.33%" align="center" valign="middle">
-      <strong>03 / FOCUS</strong>
+  </tr>
+
+  <tr>
+    <td align="center" valign="middle">
+      <img src="assets/numbers/02.svg" width="42" alt="02"/>
+    </td>
+    <td align="left" valign="middle">
+      <strong>EDUCATION</strong>
       <br/>
-      <sub>IN DEVELOPMENT</sub>
+      <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="middle">
+      <img src="assets/numbers/03.svg" width="42" alt="03"/>
+    </td>
+    <td align="left" valign="middle">
+      <strong>FOCUS</strong>
       <br/>
-      Data · Software · Cloud
+      <sub>DATA · SOFTWARE · CLOUD</sub>
     </td>
   </tr>
 </table>
+
+</div>
 
 <br/>
 
