@@ -35,7 +35,7 @@ From real-world operations to digital solutions.
 </div>
 <br/>
 
-<div align="center">
+<br>
 
   <tr>
     <td align="center" valign="middle" width="65">
@@ -70,7 +70,6 @@ From real-world operations to digital solutions.
     </td>
   </tr>
 
-</div>
 
 <br/>
 
