@@ -107,15 +107,14 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 </a>
 <br/><sub>Gestión de información</sub>
 </td>
-</tr>
+</tr>  
+</table>
 
-  <div align="center">
+ <div align="center">
   <img src="assets/dividers/divider-main.svg"
        width="100%"
        alt="Separador decorativo"/>
 </div>
-  
-</table>
 
 <a href="https://github.com/Davidcastanom?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-00A8FF?style=for-the-badge&logo=github&logoColor=white"/>
