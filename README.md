@@ -82,9 +82,6 @@ SELECTED PROJECTS
 <br/><br/>
 
 <img src="assets/banners/hero-banner.png" width="100%" height="17"/>
-
-<img src="assets/dividers/divider-header.svg" width="100%" height="17" alt=""/>
-
 <table>
 <tr>
 <td width="33%" valign="top">
