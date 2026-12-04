@@ -35,40 +35,33 @@ From real-world operations to digital solutions.
 </div>
 <br/>
 
-<table>
-  
+<table> 
 <tr>
+  <td width="33%" align="center">
+    <strong>01 / EXPERIENCE</strong>
+     <br/>
+     <sub>10+ YEARS</sub>
+    <br/>
+    Production · Logistics · Inventory
+    </td> 
 
   <td width="33%" align="center">
-
-<strong>01 / EXPERIENCE</strong>
-<br/>
-<sub>10+ YEARS</sub>
-<br/>
-Production · Logistics · Inventory
-
-</td> 
+    <strong>02 / EDUCATION</strong>
+      <br/>
+      <sub>IU DIGITAL</sub>
+      <br/>
+      Business Administration Management
+      </td>
 
 <td width="33%" align="center">
-
-<strong>02 / EDUCATION</strong>
-<br/>
-<sub>IU DIGITAL</sub>
-<br/>
-Business Administration Management
-
-</td>
-
-<td width="33%" align="center">
-
-<strong>03 / FOCUS</strong>
-<br/>
-<sub>IN DEVELOPMENT</sub>
-<br/>
-Data · Software · Cloud
-
-</td>
-</tr>
+    <strong>03 / FOCUS</strong>
+      <br/>
+      <sub>IN DEVELOPMENT</sub>
+      <br/>
+      Data · Software · Cloud
+      </td>
+    </tr>
+    
 </table>
 
 <br/>
