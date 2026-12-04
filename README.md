@@ -12,13 +12,25 @@ From real-world operations to digital solutions.
 
 <br/>
 
-<a href="https://data-analyst-technical-portfolio-da.vercel.app/"><strong>PORTFOLIO ↗</strong></a>
-  ·  
-<a href="https://www.linkedin.com/in/david-esteban-casta%C3%B1o-meneses-62a30a350/">LINKEDIN ↗</a>
-  ·  
-<a href="https://orcid.org/0009-0007-2870-4826">ORCID ↗</a>
-  ·  
-<a href="mailto:david.castanom@est.iudigital.edu.co">CONTACT ↗</a>
+</div>
+
+<div align="center">
+
+<a href="https://data-analyst-technical-portfolio-da.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-080B10?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/david-esteban-casta%C3%B1o-meneses-62a30a350/">
+<img src="https://img.shields.io/badge/LINKEDIN-080B10?style=for-the-badge&logo=linkedin&logoColor=00A8FF" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://orcid.org/0009-0007-2870-4826">
+<img src="https://img.shields.io/badge/ORCID-080B10?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID"/>
+</a>
+&nbsp;
+<a href="mailto:david.castanom@est.iudigital.edu.co">
+<img src="https://img.shields.io/badge/CONTACT-080B10?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Contact"/>
+</a>
 
 </div>
 
