@@ -1,0 +1,36 @@
+?variant="standard" id="59381" title="SVG — Subtle Wave Divider"
+```svg
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 36"
+     preserveAspectRatio="none">
+
+  <defs>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A8FF" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00A8FF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M0 13 C200 13 300 25 600 25 C900 25 1000 13 1200 13"
+    fill="none"
+    stroke="#00A8FF"
+    stroke-width="1"
+    opacity="0.25"/>
+
+  <path
+    d="M0 13 C200 13 300 25 600 25 C900 25 1000 13 1200 13"
+    fill="none"
+    stroke="url(#wave)"
+    stroke-width="1.2"/>
+
+  <path
+    d="M500 25 Q600 28 700 25"
+    fill="none"
+    stroke="#00E5FF"
+    stroke-width="1"
+    opacity="0.45"/>
+
+</svg>
+```
