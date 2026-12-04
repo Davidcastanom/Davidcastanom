@@ -85,7 +85,7 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 </td>
 
 <td align="center" width="33%">
-<a href="https://github.com/Davidcastanom/digital-passport">
+<a href="[https://github.com/Davidcastanom/digital-passport](https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/)">
 <img src="assets/projects/digital-passport.png" width="100%" alt="Digital Passport"/>
 <br/><b>DIGITAL PASSPORT</b>
 </a>
