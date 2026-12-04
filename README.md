@@ -36,11 +36,9 @@ From real-world operations to digital solutions.
 <br/>
 
 <table> 
-  
-  <td width="70%" align="center"> 
-    
+      
  <tr>
-  <td width="33%" align="center">
+  <td width="40%" align="center">
     <strong>01 / EXPERIENCE</strong>
      <br/>
      <sub>10+ YEARS</sub>
@@ -48,7 +46,7 @@ From real-world operations to digital solutions.
     Production · Logistics · Inventory
     </td> 
 
-  <td width="33%" align="center">
+  <td width="40%" align="center">
     <strong>02 / EDUCATION</strong>
       <br/>
       <sub>IU DIGITAL</sub>
@@ -56,7 +54,7 @@ From real-world operations to digital solutions.
       Business Administration Management
       </td>
 
-<td width="33%" align="center">
+<td width="40%" align="center">
     <strong>03 / FOCUS</strong>
       <br/>
       <sub>IN DEVELOPMENT</sub>
@@ -65,7 +63,6 @@ From real-world operations to digital solutions.
       </td>
     </tr>
 
-   </td> 
       
 </table>
 
