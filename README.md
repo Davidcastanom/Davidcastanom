@@ -4,18 +4,19 @@
   
 # David Castaño.
 
+**BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
+
+Estudiante de Tecnología en Gestión Administrativa | IU Digital de Antioquia
+
+Conectando la experiencia empresarial con el desarrollo de soluciones digitales.
+
+
 <div align="center">
   <img src="assets/dividers/divider-header.svg"
        width="100%"
        height="36"
        alt="Separador"/>
 </div>
-
-**BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
-
-Estudiante de Tecnología en Gestión Administrativa | IU Digital de Antioquia
-
-Conectando la experiencia empresarial con el desarrollo de soluciones digitales.
 
 <br/>
 
@@ -68,6 +69,13 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 
 
 <div align="center">
+
+<div align="center">
+  <img src="assets/dividers/divider-header.svg"
+       width="100%"
+       height="36"
+       alt="Separador"/>
+</div>
 
 ### SELECTED WORK
 
