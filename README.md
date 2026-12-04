@@ -19,7 +19,6 @@ Conectando la experiencia empresarial con el desarrollo de soluciones digitales.
 
 </div>
 
----
 
 <table>
 <tr>
