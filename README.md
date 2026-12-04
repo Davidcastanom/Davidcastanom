@@ -37,7 +37,9 @@ From real-world operations to digital solutions.
 
 <table>
   
-<tr> <td width="33%" align="center">
+<tr>
+
+  <td width="33%" align="center">
 
 <strong>01 / EXPERIENCE</strong>
 <br/>
@@ -45,7 +47,9 @@ From real-world operations to digital solutions.
 <br/>
 Production · Logistics · Inventory
 
-</td> <td width="33%" align="center">
+</td> 
+
+<td width="33%" align="center">
 
 <strong>02 / EDUCATION</strong>
 <br/>
@@ -103,7 +107,7 @@ SELECTED PROJECTS
 
 <p align="center"> Herramienta de consulta, comparación y simulación de tasas de interés. </p>
 
-<p align="center"> <a href="https://github.com/Davidcastanom/Credit_Intelligence_Colombia">SOURCE WEB ↗</a> </p>
+<p align="center"> <a href="https://credit-intelligence-colombia-1.onrender.com/">SOURCE WEB ↗</a> </p>
 
 </td>
 
@@ -122,7 +126,7 @@ Herramienta para limpieza, validación y evaluación de calidad de datos.
 </p>
 
 <p align="center">
-<a href="https://github.com/Davidcastanom/auditdata-ai">SOURCE WEB ↗</a>
+<a href="https://auditdata-ai-1.onrender.com/">SOURCE WEB ↗</a>
 </p>
 
 </td>
@@ -142,7 +146,7 @@ Propuesta de gestión centralizada e interoperabilidad de información.
 </p>
 
 <p align="center">
-<a href="https://github.com/Davidcastanom/digital-passport">SOURCE WEB ↗</a>
+<a href="https://digital-passport-ujnzphfeblnhnw3qgw4enp.streamlit.app/">SOURCE WEB ↗</a>
 </p>
 
 </td> </tr> </table>
