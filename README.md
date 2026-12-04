@@ -4,9 +4,8 @@
 
 <br/>
 
-# David Castaño.
-
 <div align="center">
+  # David Castaño.
   <img src="assets/dividers/divider-header.svg"
        width="100%"
        height="36"
