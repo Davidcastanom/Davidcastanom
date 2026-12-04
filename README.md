@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banners/hero-banner.png" width="50%" alt="David Castaño | Business & Technology"/>
+<img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 
 <img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
 
@@ -65,9 +65,9 @@ From real-world operations to digital solutions.
 
 TECHNOLOGY STACK
 
-<img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
+<img src="assets/banners/hero-banner.png" width="50%"/>
 
-<img src="assets/dividers/divider-header.svg" width="50%" height="5" alt=""/>
+<img src="assets/dividers/divider-header.svg" width="100%" height="5" alt=""/>
 
 <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,flask,sqlite,git,github,linux&theme=dark" alt="Technology stack"/>
 
