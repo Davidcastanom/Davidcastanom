@@ -34,43 +34,44 @@ From real-world operations to digital solutions.
 
 </div>
 
-<div>
-<br>
-  <tr>
-    <td align="center" valign="middle" width="65">
-      <img src="assets/numbers/01.svg" width="42" alt="01"/>
-    </td>
-   </tr>
-      <td align="left" valign="middle">
-      <strong>EXPERIENCE</strong>
-  <br/>
-      <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
-      </td>
-  </tr>
-  
-<br>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="assets/numbers/02.svg" width="42" alt="02"/>
-    </td>
-    <td align="left" valign="middle">
-      <strong>EDUCATION</strong>
-      <br/>
-      <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle">
-      <img src="assets/numbers/03.svg" width="42" alt="03"/>
-    </td>
-     <td align="left" valign="middle">
-      <strong>FOCUS</strong>
-      <br/>
-      <sub>DATA · SOFTWARE · CLOUD</sub>
-    </td>
-  </tr>
-<br/>
+<div align="center">
+    <br>
+      <tr>
+        <td align="center" valign="middle" width="65">
+        <img src="assets/numbers/01.svg" width="42" alt="01"/>
+        <td align="left" valign="middle">
+              <strong>EXPERIENCE</strong>
+              <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
+        </td>
+      </tr>    
+    <br/>
+              
+              </td>
+          </tr>
+          
+          <br>
+            <tr>
+            <td align="center" valign="middle">
+              <img src="assets/numbers/02.svg" width="42" alt="02"/>
+            </td>
+            <td align="left" valign="middle">
+              <strong>EDUCATION</strong>
+              <br/>
+              <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
+            </td>
+          </tr>
+        
+            <tr>
+            <td align="center" valign="middle">
+              <img src="assets/numbers/03.svg" width="42" alt="03"/>
+            </td>
+             <td align="left" valign="middle">
+              <strong>FOCUS</strong>
+              <br/>
+              <sub>DATA · SOFTWARE · CLOUD</sub>
+            </td>
+            </tr>
+          <br/>
 
 </div>
 
