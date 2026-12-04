@@ -36,18 +36,19 @@ From real-world operations to digital solutions.
 <br/>
 
 <br>
-
   <tr>
     <td align="center" valign="middle" width="65">
       <img src="assets/numbers/01.svg" width="42" alt="01"/>
     </td>
-    <td align="left" valign="middle">
+   </tr>
+      <td align="left" valign="middle">
       <strong>EXPERIENCE</strong>
-      <br/>
+  <br/>
       <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
-    </td>
+      </td>
   </tr>
-
+  
+<br>
   <tr>
     <td align="center" valign="middle">
       <img src="assets/numbers/02.svg" width="42" alt="02"/>
