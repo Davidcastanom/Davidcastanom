@@ -33,8 +33,9 @@ From real-world operations to digital solutions.
 
 <div align="center">
   <br/>
+  <a align="left">
     <img src="assets/numbers/01.svg" width="34" height="34" alt="01"/>
-  
+  </a>
   <p>
     &nbsp;<strong>EXPERIENCE</strong>
     &nbsp;·&nbsp;
