@@ -1,8 +1,20 @@
 <div align="center">
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
+  <div align="center">
+  <img src="assets/dividers/divider-header.svg"
+       width="100%"
+       height="36"
+       alt="Separador"/>
+</div>
 <br/>
   
 # David Castaño.
+<div align="center">
+  <img src="assets/dividers/divider-header.svg"
+       width="100%"
+       height="36"
+       alt="Separador"/>
+</div>
 
 **BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
 
