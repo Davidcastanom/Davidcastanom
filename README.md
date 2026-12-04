@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banners/rayo.png" width="100%" height="20"/>
+
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 
 <img src="assets/dividers/divider-header.svg" width="100%" height="24" alt=""/>
@@ -76,9 +78,6 @@ TECHNOLOGY STACK
 SELECTED PROJECTS
 
 <sub>BUILDING SOLUTIONS FOR REAL-WORLD PROBLEMS</sub>
-
-<br/><br/>
-
 <img src="assets/banners/rayo.png" width="100%" height="20"/>
 <table>
 <tr>
