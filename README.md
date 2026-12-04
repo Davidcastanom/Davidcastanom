@@ -3,6 +3,14 @@
 <img src="assets/banners/hero-banner.png" width="100%" alt="David Castaño | Business & Technology"/>
 
 <br/>
+<div align="center">
+  <img src="assets/dividers/divider-header.svg"
+       width="100%"
+       height="36"
+       alt="Separador"/>
+</div>
+
+#David Castaño.
 
 **BUSINESS MANAGEMENT · TECHNOLOGY · DIGITAL INNOVATION**
 
@@ -66,7 +74,6 @@ Mi interés: desarrollar soluciones tecnológicas para problemas empresariales r
 
 *Explora algunos de mis proyectos.*
 
-<table>
   <div align="center">
   <img src="assets/dividers/divider-main.svg"
        width="100%"
