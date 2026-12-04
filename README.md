@@ -37,30 +37,26 @@ From real-world operations to digital solutions.
 <div align="center">
   <br/>
 
-  <div>
-    <img src="assets/numbers/01.svg" width="42" alt="01" align="middle"/>
-    <strong>EXPERIENCE</strong>
-    <br/>
-    <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
-  </div>
+  <p>
+    <img src="assets/numbers/01.svg" width="30" alt="01" align="middle"/>
+    &nbsp;<strong>EXPERIENCE</strong>
+    &nbsp;·&nbsp;
+    <sub>10+ YEARS IN PRODUCTION, LOGISTICS & INVENTORY</sub>
+  </p>
 
-  <br/>
+  <p>
+    <img src="assets/numbers/02.svg" width="30" alt="02" align="middle"/>
+    &nbsp;<strong>EDUCATION</strong>
+    &nbsp;·&nbsp;
+    <sub>IU DIGITAL DE ANTIOQUIA</sub>
+  </p>
 
-  <div>
-    <img src="assets/numbers/02.svg" width="42" alt="02" align="middle"/>
-    <strong>EDUCATION</strong>
-    <br/>
-    <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
-  </div>
-
-  <br/>
-
-  <div>
-    <img src="assets/numbers/03.svg" width="42" alt="03" align="middle"/>
-    <strong>FOCUS</strong>
-    <br/>
+  <p>
+    <img src="assets/numbers/03.svg" width="30" alt="03" align="middle"/>
+    &nbsp;<strong>FOCUS</strong>
+    &nbsp;·&nbsp;
     <sub>DATA · SOFTWARE · CLOUD</sub>
-  </div>
+  </p>
 
   <br/>
 </div>
