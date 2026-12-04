@@ -33,8 +33,8 @@ From real-world operations to digital solutions.
 </a>
 
 </div>
-<br/>
 
+<div>
 <br>
   <tr>
     <td align="center" valign="middle" width="65">
@@ -70,6 +70,7 @@ From real-world operations to digital solutions.
       <sub>DATA · SOFTWARE · CLOUD</sub>
     </td>
   </tr>
+</div>
 
 
 <br/>
