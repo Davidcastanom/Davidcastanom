@@ -37,38 +37,30 @@ From real-world operations to digital solutions.
 <div align="center">
   <br/>
 
-  <table>
-    <tr>
-      <td align="center" valign="middle" width="65">
-        <img src="assets/numbers/01.svg" width="42" alt="01"/>
-      </td>
-      <td align="left" valign="middle">
-        <strong>EXPERIENCE</strong>
-        <br/>
-        <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle" width="65">
-        <img src="assets/numbers/02.svg" width="42" alt="02"/>
-      </td>
-      <td align="left" valign="middle">
-        <strong>EDUCATION</strong>
-        <br/>
-        <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle" width="65">
-        <img src="assets/numbers/03.svg" width="42" alt="03"/>
-      </td>
-      <td align="left" valign="middle">
-        <strong>FOCUS</strong>
-        <br/>
-        <sub>DATA · SOFTWARE · CLOUD</sub>
-      </td>
-    </tr>
-  </table>
+  <div align="center">
+    <img src="assets/numbers/01.svg" width="42" alt="01"/>
+    <strong>EXPERIENCE</strong>
+    <br/>
+    <sub>10+ YEARS · PRODUCTION · LOGISTICS · INVENTORY</sub>
+  </div>
+
+  <br/>
+
+  <div align="center">
+    <img src="assets/numbers/02.svg" width="42" alt="02"/>
+    <strong>EDUCATION</strong>
+    <br/>
+    <sub>IU DIGITAL DE ANTIOQUIA · BUSINESS ADMINISTRATION MANAGEMENT</sub>
+  </div>
+
+  <br/>
+
+  <div align="center">
+    <img src="assets/numbers/03.svg" width="42" alt="03"/>
+    <strong>FOCUS</strong>
+    <br/>
+    <sub>DATA · SOFTWARE · CLOUD</sub>
+  </div>
 
   <br/>
 </div>
